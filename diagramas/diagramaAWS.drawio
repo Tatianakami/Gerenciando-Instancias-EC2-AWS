@@ -1,0 +1,69 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" version="28.2.0">
+  <diagram name="Page-1" id="aaaa8250-4180-3840-79b5-4cada1eebb92">
+    <mxGraphModel dx="1426" dy="1843" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" background="none" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="B3UJ48-bAMBRFhIbNdYN-2" value="" style="outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.volume;fillColor=#E05243;gradientColor=none;" vertex="1" parent="1">
+          <mxGeometry x="50" y="-642" width="52.5" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="B3UJ48-bAMBRFhIbNdYN-18" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontStyle=1;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;horizontal=0;edgeStyle=elbowEdgeStyle;flowAnimation=1;" edge="1" parent="1" source="B3UJ48-bAMBRFhIbNdYN-3" target="B3UJ48-bAMBRFhIbNdYN-2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="160" y="-360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B3UJ48-bAMBRFhIbNdYN-19" value="&lt;font style=&quot;vertical-align: inherit;&quot; dir=&quot;auto&quot;&gt;&lt;font style=&quot;vertical-align: inherit;&quot; dir=&quot;auto&quot;&gt;enviar arquivo&lt;/font&gt;&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="B3UJ48-bAMBRFhIbNdYN-18">
+          <mxGeometry x="0.043" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B3UJ48-bAMBRFhIbNdYN-3" value="" style="verticalLabelPosition=bottom;aspect=fixed;html=1;shape=mxgraph.salesforce.web;fillColorStyles=fillColor2,fillColor3,fillColor4;fillColor2=#032d60;fillColor3=#0d9dda;fillColor4=#ffffff;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="410" y="-440" width="60" height="47.400000000000006" as="geometry" />
+        </mxCell>
+        <mxCell id="B3UJ48-bAMBRFhIbNdYN-4" value="Actor" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="590" y="-446.3" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="B3UJ48-bAMBRFhIbNdYN-10" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.817;entryY=0.485;entryDx=0;entryDy=0;entryPerimeter=0;fontStyle=1;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;horizontal=0;edgeStyle=elbowEdgeStyle;flowAnimation=1;" edge="1" parent="1" source="B3UJ48-bAMBRFhIbNdYN-4" target="B3UJ48-bAMBRFhIbNdYN-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B3UJ48-bAMBRFhIbNdYN-14" value="&lt;font style=&quot;vertical-align: inherit;&quot; dir=&quot;auto&quot;&gt;&lt;font style=&quot;vertical-align: inherit;&quot; dir=&quot;auto&quot;&gt;AWS&lt;/font&gt;&lt;/font&gt;" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="31.25" y="-930" width="110" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="B3UJ48-bAMBRFhIbNdYN-17" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontStyle=1;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;horizontal=0;edgeStyle=elbowEdgeStyle;flowAnimation=1;" edge="1" parent="1" source="B3UJ48-bAMBRFhIbNdYN-16" target="B3UJ48-bAMBRFhIbNdYN-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B3UJ48-bAMBRFhIbNdYN-26" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontStyle=1;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;horizontal=0;edgeStyle=elbowEdgeStyle;flowAnimation=1;" edge="1" parent="1" source="B3UJ48-bAMBRFhIbNdYN-16" target="B3UJ48-bAMBRFhIbNdYN-25">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="290" y="-920" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B3UJ48-bAMBRFhIbNdYN-27" value="&lt;font style=&quot;vertical-align: inherit;&quot; dir=&quot;auto&quot;&gt;&lt;font style=&quot;vertical-align: inherit;&quot; dir=&quot;auto&quot;&gt;RDS&lt;/font&gt;&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="B3UJ48-bAMBRFhIbNdYN-26">
+          <mxGeometry x="0.7467" y="-2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B3UJ48-bAMBRFhIbNdYN-28" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontStyle=1;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;horizontal=0;edgeStyle=elbowEdgeStyle;flowAnimation=1;" edge="1" parent="1" source="B3UJ48-bAMBRFhIbNdYN-16" target="B3UJ48-bAMBRFhIbNdYN-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B3UJ48-bAMBRFhIbNdYN-16" value="" style="outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.ec2;fillColor=#F58534;gradientColor=none;" vertex="1" parent="1">
+          <mxGeometry x="243" y="-652" width="76.5" height="93" as="geometry" />
+        </mxCell>
+        <mxCell id="B3UJ48-bAMBRFhIbNdYN-21" value="&lt;font style=&quot;vertical-align: inherit;&quot; dir=&quot;auto&quot;&gt;&lt;font style=&quot;vertical-align: inherit;&quot; dir=&quot;auto&quot;&gt;EC2&lt;/font&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="265" y="-682" width="50" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="B3UJ48-bAMBRFhIbNdYN-22" value="" style="outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.volume;fillColor=#E05243;gradientColor=none;" vertex="1" parent="1">
+          <mxGeometry x="480" y="-643" width="52.5" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="B3UJ48-bAMBRFhIbNdYN-23" value="&lt;font style=&quot;vertical-align: inherit;&quot; dir=&quot;auto&quot;&gt;&lt;font style=&quot;vertical-align: inherit;&quot; dir=&quot;auto&quot;&gt;E-EBS&lt;/font&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="490" y="-682" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="B3UJ48-bAMBRFhIbNdYN-25" value="" style="outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.rds;fillColor=#2E73B8;gradientColor=none;" vertex="1" parent="1">
+          <mxGeometry x="245.25" y="-870" width="72" height="81" as="geometry" />
+        </mxCell>
+        <mxCell id="B3UJ48-bAMBRFhIbNdYN-31" value="E-EBS" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="45" y="-672" width="60" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
